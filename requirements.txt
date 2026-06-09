@@ -1,0 +1,10 @@
+fastapi
+langchain
+langchain-core
+langchain-google-genai
+langchain-openai
+openai
+python-dotenv
+requests
+streamlit
+uvicorn
